@@ -1,0 +1,110 @@
+% CV Anas Bennouna - compile with pdfLaTeX
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\IfFileExists{lmodern.sty}{\usepackage{lmodern}}{}
+\usepackage[top=1.7cm,bottom=1.6cm,left=1.9cm,right=1.9cm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={CV - Anas Bennouna},pdfauthor={Anas Bennouna}}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setcounter{secnumdepth}{0}
+\makeatletter
+\renewcommand{\section}{\@startsection{section}{1}{0pt}{-16pt}{3pt}{\normalfont\large\bfseries}}
+\renewenvironment{itemize}{\begin{list}{\textbullet}{%
+  \setlength{\leftmargin}{1.3em}\setlength{\labelwidth}{0.8em}\setlength{\labelsep}{0.5em}%
+  \setlength{\topsep}{1pt}\setlength{\partopsep}{0pt}\setlength{\itemsep}{1pt}\setlength{\parsep}{0pt}}}{\end{list}}
+\makeatother
+
+% \entry{Title}{Organisation}{Dates}
+\newcommand{\entry}[3]{\par\vspace{4.5pt}\textbf{#1}, \textit{#2}\hfill #3\par}
+
+
+\begin{document}
+\raggedright
+
+\begin{center}
+  {\LARGE\bfseries Anas Bennouna}\par\vspace{4pt}
+  Computer Science student, EPFL \textperiodcentered{} Lausanne, Switzerland \textperiodcentered{}
+  \href{mailto:anas.bennouna@epfl.ch}{anas.bennouna@epfl.ch}
+  \par\vspace{2pt}
+  \href{https://www.linkedin.com/in/anas-bennouna}{LinkedIn} \textperiodcentered{}
+  \href{https://people.epfl.ch/anas.bennouna}{EPFL profile} \textperiodcentered{}
+  \href{https://bennouna.dev}{Website}
+\end{center}
+
+\section{Education}
+
+\entry{BSc in Computer Science}{EPFL, Lausanne}{Sept 2025 -- present}
+\begin{itemize}
+  \item Selected coursework: Introduction to Programming (5.75/6), AICC I (5/6), Sustainability (5.75/6)
+  \item Course project (Sustainability): group report on the water use of data centres
+\end{itemize}
+
+\entry{French Baccalauréat}{Lycée Français Guy de Maupassant, Casablanca}{2025}
+\begin{itemize}
+  \item 17.36/20, highest honours. Mathematics 19/20, Physics-Chemistry 20/20, Further Mathematics option
+  \item Selected for the Concours Général in Mathematics, the French national competition
+\end{itemize}
+
+\section{Community involvement}
+
+\entry{Head of Services, Committee Member}{CLIC, IC student association, EPFL}{Aug 2026 -- present}
+\begin{itemize}
+  \item Run the student lounge of the IC building and set up its free board-game corner
+  \item Turned an occasional community event into a larger one, held every two weeks for all IC students
+  \item Handle logistics for the faculty hoodies, from the design contest to the order
+\end{itemize}
+
+\entry{Course Lead, AICC I (discrete mathematics)}{Students for Students (S4S), EPFL}{Summer 2026}
+\begin{itemize}
+  \item Selected to lead one course of a pre-semester programme run by students for new students
+  \item Recruited and led a team of 15+ speakers, assistants and content designers
+  \item Set the team's deadlines, coached speakers and gave them feedback before their sessions
+  \item Produced and proofread 60 pages of course notes and two problem sets with solutions
+  \item Ran the course during the S4S week for 100+ participants
+\end{itemize}
+
+\section{Student representation}
+
+\entry{Student Representation Team}{AGEPoly, EPFL student union}{Sept 2026 -- present}
+\begin{itemize}
+  \item Only student in the ``Flourish: Assessment for depth and creativity'' task force (Teaching Support Centre), which is writing assessment guidelines for teachers; question existing practices from the student side
+  \item Co-writing a handbook that explains to students which exam and study arrangements they can get
+  \item Committee member of the round table of section associations, which meets two to three times a semester
+\end{itemize}
+
+\entry{Elected Student Member}{IC Faculty Council, EPFL}{Sept 2026 -- present}
+\begin{itemize}
+  \item Elected by students after a campaign; bring the student view to faculty discussions
+\end{itemize}
+
+\entry{Class Representative}{first-year Computer Science, EPFL}{2025 -- 2026}
+
+\section{High-school activities}
+
+\vspace{4.5pt}\textbf{Leo Club Impact:} treasurer of a service club of about 60 members (2024 -- 2025)\par\vspace{1.5pt}
+\textbf{School life:} class representative (two years), editor and treasurer of the school newspaper\par\vspace{1.5pt}
+\textbf{Other:} under-12 football coach (one year), committee chair at the school's Model United Nations
+
+\section{Work experience}
+
+\entry{IT Support Intern}{CIH Bank, Casablanca}{July 2024}
+\begin{itemize}
+  \item Solved hardware and software issues for bank employees, on site and through the IT hotline
+\end{itemize}
+
+\entry{Observation Intern}{AfriTechia, digital signage company, Casablanca}{Dec 2021}
+
+% Optional
+% \section{Projects}
+% \entry{Project name}{Tools}{Year}
+
+\section{Skills, languages and interests}
+
+\vspace{4.5pt}\textbf{Computing:} Java, Git, \LaTeX, HTML/CSS (basic), Pix digital skills certificate (Advanced)\par\vspace{1.5pt}
+\textbf{Languages:} French (native), Moroccan Arabic (native), English (C1, IELTS), Spanish (B1, DELE)\par\vspace{1.5pt}
+\textbf{Interests:} football, nutrition, cooking, photography, climate and politics
+
+\end{document}

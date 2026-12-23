@@ -1,0 +1,8 @@
+# Fichiers temporaires de LaTeX
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.out
+*.toc
