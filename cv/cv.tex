@@ -3,7 +3,7 @@
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \IfFileExists{lmodern.sty}{\usepackage{lmodern}}{}
-\usepackage[top=1.7cm,bottom=1.6cm,left=1.9cm,right=1.9cm]{geometry}
+\usepackage[top=1.5cm,bottom=1.4cm,left=1.9cm,right=1.9cm]{geometry}
 \usepackage[hidelinks]{hyperref}
 \hypersetup{pdftitle={CV - Anas Bennouna},pdfauthor={Anas Bennouna}}
 
@@ -11,14 +11,14 @@
 \setlength{\parindent}{0pt}
 \setcounter{secnumdepth}{0}
 \makeatletter
-\renewcommand{\section}{\@startsection{section}{1}{0pt}{-16pt}{3pt}{\normalfont\large\bfseries}}
+\renewcommand{\section}{\@startsection{section}{1}{0pt}{-12pt}{2pt}{\normalfont\large\bfseries}}
 \renewenvironment{itemize}{\begin{list}{\textbullet}{%
   \setlength{\leftmargin}{1.3em}\setlength{\labelwidth}{0.8em}\setlength{\labelsep}{0.5em}%
   \setlength{\topsep}{1pt}\setlength{\partopsep}{0pt}\setlength{\itemsep}{1pt}\setlength{\parsep}{0pt}}}{\end{list}}
 \makeatother
 
 % \entry{Title}{Organisation}{Dates}
-\newcommand{\entry}[3]{\par\vspace{4.5pt}\textbf{#1}, \textit{#2}\hfill #3\par}
+\newcommand{\entry}[3]{\par\vspace{4pt}\textbf{#1}, \textit{#2}\hfill #3\par}
 
 
 \begin{document}
@@ -46,6 +46,13 @@
 \begin{itemize}
   \item 17.36/20, highest honours. Mathematics 19/20, Physics-Chemistry 20/20, Further Mathematics option
   \item Selected for the Concours Général in Mathematics, the French national competition
+\end{itemize}
+
+\section{Projects}
+
+\entry{ICMaze}{Introduction to Programming, EPFL, Java}{2025}
+\begin{itemize}
+  \item Graded 6/6 and ranked third-best project of the course
 \end{itemize}
 
 \section{Community involvement}
@@ -96,10 +103,6 @@
 \end{itemize}
 
 \entry{Observation Intern}{AfriTechia, digital signage company, Casablanca}{Dec 2021}
-
-% Optional
-% \section{Projects}
-% \entry{Project name}{Tools}{Year}
 
 \section{Skills, languages and interests}
 
